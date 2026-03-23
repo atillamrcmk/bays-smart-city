@@ -1,0 +1,56 @@
+# ─── Bağımlılıklar ───
+node_modules/
+**/node_modules/
+
+# ─── Ortam değişkenleri (asla commit edilmemeli) ───
+# Sıra önemli: önce ignore, sonra .env.example şablonları hariç tutulur.
+.env
+**/.env
+**/.env.*
+!**/.env.example
+**/.env.local
+**/.env.*.local
+
+# ─── Derleme çıktıları ───
+dist/
+build/
+**/dist/
+**/build/
+*.tsbuildinfo
+
+# ─── Loglar ───
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Test / coverage ───
+coverage/
+.nyc_output/
+
+# ─── IDE ve editör ───
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# ─── İşletim sistemi ───
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ─── Geçici dosyalar ───
+*.tmp
+*.temp
+.cache/
+
+# ─── Cursor / araçlar (isteğe bağlı) ───
+.cursor/
